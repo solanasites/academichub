@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY ACADEMIC HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div><strong>MY ACADEMIC HUB</strong><small>Student Workspace</small></div>
+    </div>
+
+    <div class="profile-mini">
+      <div class="avatar" id="avatar">JL</div>
+      <div><strong id="profileNameSide">Student</strong><small>Personal workspace</small></div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-link active" data-page="dashboard"><i class="fa-solid fa-grid-2"></i> Dashboard</button>
+      <button class="nav-link" data-page="subjects"><i class="fa-solid fa-book-open"></i> My Subjects</button>
+      <button class="nav-link" data-page="files"><i class="fa-solid fa-folder-open"></i> All Files</button>
+      <button class="nav-link" data-page="quizzes"><i class="fa-solid fa-circle-question"></i> Quizzes</button>
+      <button class="nav-link" data-page="peta"><i class="fa-solid fa-trophy"></i> PETA</button>
+      <button class="nav-link" data-page="assignments"><i class="fa-solid fa-list-check"></i> Assignments</button>
+      <button class="nav-link" data-page="projects"><i class="fa-solid fa-diagram-project"></i> Projects</button>
+      <button class="nav-link" data-page="reviewers"><i class="fa-solid fa-book"></i> Reviewers</button>
+      <button class="nav-link" data-page="code"><i class="fa-solid fa-code"></i> Code</button>
+      <button class="nav-link" data-page="calendar"><i class="fa-solid fa-calendar-days"></i> Calendar</button>
+      <button class="nav-link" data-page="favorites"><i class="fa-solid fa-star"></i> Favorites</button>
+      <button class="nav-link" data-page="trash"><i class="fa-solid fa-trash"></i> Trash</button>
+      <button class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i> Settings</button>
+    </nav>
+
+    <div class="storage-card">
+      <div class="storage-head"><span>Browser Storage</span><i class="fa-solid fa-database"></i></div>
+      <div class="storage-track"><div id="storageBar"></div></div>
+      <small id="storageText">0 files</small>
+      <p>Files are stored in this browser using IndexedDB.</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-button mobile-only" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="globalSearch" type="search" placeholder="Search anything...">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <div class="top-right">
+        <button class="icon-button" id="themeBtn" title="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-button" id="quickUpload" title="Upload"><i class="fa-solid fa-cloud-arrow-up"></i></button>
+        <div class="top-profile">
+          <div class="avatar" id="avatarTop">JL</div>
+          <div><strong id="profileNameTop">Student</strong><small>My Hub</small></div>
+        </div>
+      </div>
+    </header>
+
+    <section id="content" class="content"></section>
+  </main>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal">
+    <button class="modal-x" id="modalX"><i class="fa-solid fa-xmark"></i></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<input id="filePicker" type="file" multiple hidden>
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
